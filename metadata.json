@@ -1,0 +1,6 @@
+{
+  "name": "AI Chat Assistant",
+  "description": "An intelligent AI chatbot assistant with Gemini streaming responses, chat history, markdown & syntax highlighting, file upload, voice input, speech output, and dark mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
